@@ -42,6 +42,16 @@ Recreate any reference website layout in Elementor, Tailwind, HTML or React with
 
 Creators, freelancers, developers, marketers and business owners who want professional results from AI without writing complex prompts from scratch.
 
+## ❓ FAQ: Reference Material and Originality
+
+**What should I provide for the closest match?** A live URL or full-page screenshots (desktop and mobile), plus your brand colors, fonts, and logo. Screenshots alone hide hover states and spacing, so note any animations you want kept.
+
+**Can it copy a competitor site exactly?** It recreates layout patterns and structure, but copy, images, logos, and branding should be your own — treat the reference as a design brief, not as assets to reuse.
+
+**What if a section looks off on mobile?** Ask for a breakpoint-by-breakpoint pass naming the section, rather than a full rebuild, so approved sections stay untouched.
+
+---
+
 ## 🔗 More Free Skills by MegaArtAiKing
 
 - [Make Any AI Model 10x Smarter — Universal Brain Skill](https://github.com/megaartaiking-cmd/universal-ai-upgrade)
