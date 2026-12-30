@@ -64,6 +64,22 @@ Creators, freelancers, developers, marketers and business owners who want profes
 
 **Keywords:** clone-website, elementor, tailwind, react, website-design, ui-design, responsive, seo, web-design, landing-page
 
+
+---
+
+## 🧭 Choosing Your Output: Elementor, Tailwind, HTML, or React?
+
+Pick the rebuild format based on who will maintain the page after it is built, not on which looks most impressive in the first draft:
+
+| If you... | Ask for | Why |
+|---|---|---|
+| Edit the site yourself in WordPress | Elementor sections | You can change text, images, and spacing visually without touching code. |
+| Want a fast static page you can host anywhere | HTML + Tailwind | One self-contained file, easy to deploy, and simple for an agent to revise section by section. |
+| Already have a React/Next.js project | React components | The layout drops into your existing codebase and reuses your routing and components. |
+| Are still comparing layouts | HTML first | It is the quickest format to iterate on; convert to Elementor or React once the structure is approved. |
+
+State the choice in your first prompt (for example, "rebuild this layout as Elementor sections for WordPress"), so spacing, breakpoints, and component boundaries are planned for that format from the start instead of converted as an afterthought.
+
 Created by **MegaArtAiKing** ([@megaartaiking-cmd](https://github.com/megaartaiking-cmd)) · Also available free on [Agensi.io](https://www.agensi.io)
 
 ⭐ If this skill helps you, star the repo — it helps other creators find it.
